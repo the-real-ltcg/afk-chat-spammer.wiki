@@ -15,7 +15,7 @@ All commands are client-side (`/afkspam ...`):
 
 ## Config screen
 
-- **Fabric / Quilt**: with Mod Menu installed, open Mods, find AFK Chat Spammer, click the config
+- **Fabric**: with Mod Menu installed, open Mods, find AFK Chat Spammer, click the config
   (cog) icon.
 - **NeoForge**: open the Mods screen, select AFK Chat Spammer, click **Config**.
 
